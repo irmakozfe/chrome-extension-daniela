@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Daniela",
+  "version": "1.0.0",
+  "description": "Replaces YouTube images with Daniela photos.",
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["contentScript.js"]
+    }
+  ]
+}
